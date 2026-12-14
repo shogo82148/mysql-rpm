@@ -19,4 +19,4 @@ jobs:
       - name: Update spec
         run: ./download-source.sh
       - name: create a pull request if needed
-        uses: shogo82148/actions-commit-and-create-pr@v1.1.4
+        uses: shogo82148/actions-commit-and-create-pr@v1.2.0
