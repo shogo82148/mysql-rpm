@@ -13,7 +13,7 @@ workflows:
         - 'docker/setup-buildx-action@v4.4.1'
     '.github/workflows/update.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'shogo82148/actions-commit-and-create-pr@v1.1.4'
+        - 'shogo82148/actions-commit-and-create-pr@v1.2.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -35,8 +35,8 @@ dependencies:
         commit: 'sha1-f87e5991a6d7451dcb8d9637bfbc97413f497069'
         owner_id: 5429470
         repo_id: 288485773
-    'shogo82148/actions-commit-and-create-pr@v1.1.4':
-        ref: 'v1.1.4'
-        commit: 'sha1-b1322fe9da4037e9720e34ea221997cffcd3498d'
+    'shogo82148/actions-commit-and-create-pr@v1.2.0':
+        ref: 'v1.2.0'
+        commit: 'sha1-0ecf881f81ed3895a4f5075706be85bbd2cf537d'
         owner_id: 1157344
         repo_id: 443524796
